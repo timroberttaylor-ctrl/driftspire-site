@@ -1,0 +1,19 @@
+@font-face{font-family:Display;src:url(Display.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Body;src:url(Body.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Body;src:url(BodyBold.woff2) format("woff2");font-weight:700;font-display:swap}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#0e1d29;color:#fff3db;font:400 1.0625rem/1.65 Body,system-ui,sans-serif}
+header{background:linear-gradient(rgba(14,29,41,.05) 45%,#0e1d29),url(sky.webp) center 30%/cover;padding:2.5rem 1.25rem 3.25rem;text-align:center}
+header img{width:min(23rem,78vw);height:auto}
+main{max-width:42rem;margin:0 auto;padding:0 1.25rem 3rem}
+h1{font:700 2.1rem/1.2 Display,Georgia,serif;color:#f4c567;margin:0 0 .5rem;text-wrap:balance}
+h2{font:700 1.3rem/1.3 Display,Georgia,serif;color:#f4c567;margin:2.25rem 0 .4rem}
+p{margin:.4rem 0 .9rem}
+a{color:#8fe0ea;text-underline-offset:.18em}
+a:focus-visible{outline:3px solid #f4c567;outline-offset:3px;border-radius:4px}
+.when{color:#a9bcc6;margin-bottom:1.5rem}
+.mail{display:inline-block;margin:.5rem 0 .25rem;padding:.8rem 1.4rem;border-radius:.9rem;background:#e6b450;color:#2c1a05;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{background:#f4c567}
+footer{border-top:1px solid #29414f;max-width:42rem;margin:0 auto;padding:1.25rem;color:#a9bcc6;font-size:.95rem}
+footer a{margin-right:1.25rem}
